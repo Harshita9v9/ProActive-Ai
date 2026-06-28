@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  proactive-companion:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: proactive-companion:latest
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      # Add your Gemini API key here or via a .env file
+      - GEMINI_API_KEY=\${GEMINI_API_KEY}
+    restart: always

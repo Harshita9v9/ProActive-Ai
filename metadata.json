@@ -1,0 +1,6 @@
+{
+  "name": "ProActive AI",
+  "description": "An AI-powered productivity companion that proactively assists in task management, scheduling, habit tracking, and prioritizes schedules with an interactive AI Coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
